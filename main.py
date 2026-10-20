@@ -58,13 +58,6 @@ def build_transform() -> transforms.Compose:
 def main() -> None:
     args = parse_args()
 
-    if args.variant == 't' and args.weights is None:
-        raise SystemExit(
-            'eDifFIQA-T PyTorch weights are not redistributed by the upstream authors '
-            '(only an ONNX is published). Either pass --weights with a locally obtained '
-            'ediffiqaT.pth, or use onnx_inference.py with weights/ediffiqa_t.onnx.'
-        )
-
     weights_path = args.weights or f'weights/ediffiqa_{args.variant}.pth'
     print(f'Loading eDifFIQA-{args.variant.upper()} from {weights_path} on {args.device}')
 
