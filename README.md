@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > [!TIP]
-> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)** — an all-in-one face analysis toolkit.<br>
+> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)**, a unified face analysis library for Python.<br>
 > [![PyPI Version](https://img.shields.io/pypi/v/uniface.svg)](https://pypi.org/project/uniface/) [![GitHub Stars](https://img.shields.io/github/stars/yakhyo/uniface)](https://github.com/yakhyo/uniface/stargazers)
 
 PyTorch inference, ONNX export, and ONNX Runtime inference for [eDifFIQA](https://github.com/LSIbabnikz/eDifFIQA) — a face image quality estimator that predicts a single quality score from an aligned 112×112 face. Uses [UniFace](https://github.com/yakhyo/uniface) for face detection and alignment.
